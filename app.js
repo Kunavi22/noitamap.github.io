@@ -156,7 +156,7 @@ const mapDefinitions = [
         label: "Tounela",
         markersFile: "data/tuonela-markers.json",
         layers: [
-           {
+    {
         id: "Noita",
         icon: "icons/noitaLogo.png",
         sublayers: [
@@ -239,7 +239,26 @@ const mapDefinitions = [
         ]
  
     },
-    { id: "Soul", label: "Plane of Soul", markersFile: null, layers: [], disabled: true },
+    { 
+        id: "Soul", 
+        label: "Plane of Soul", 
+        markersFile: null, 
+        layers: [
+             {
+                id: "Apotheosis",
+                icon: "icons/Apotheosis.png",
+                sublayers: [
+                     ],
+                defaultOn: false
+            }
+        ], 
+        //disabled: true 
+         tiles: [
+            { tileSource: "https://github.com/Kunavi22/NoitaMapFiles/blob/master/Soul/soul-main-branch-middle-2025-01-25-786433191.dzi", x: 0.9859 },
+            { tileSource: "https://github.com/Kunavi22/NoitaMapFiles/blob/master/Soul/soul-main-branch-left-2025-01-25-786433191.dzi", x: 0 },
+            { tileSource: "https://github.com/Kunavi22/NoitaMapFiles/blob/master/Soul/soul-main-branch-right-2025-01-25-786433191.dzi", x: 1.9718, y: -0.0125 }
+        ]
+    },
     { id: "Experimentation", label: "Plane of Experimentation", markersFile: null, layers: [], disabled: true },
     { id: "Empyrean", label: "Empyrean", markersFile: null, layers: [], disabled: true }
 ];
