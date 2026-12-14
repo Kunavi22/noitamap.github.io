@@ -233,7 +233,27 @@ const mapDefinitions = [
             { tileSource: "https://github.com/Kunavi22/NoitaMapFiles/blob/master/Experimental/Experimentation-main-branch-left-2025-01-25-786433191.dzi", x: 0 },
             { tileSource: "https://github.com/Kunavi22/NoitaMapFiles/blob/master/Experimental/Experimentation-main-branch-right-2025-01-25-786433191.dzi", x: 2 * mapSectionSpan, width: mapSectionSpan }
         ]},
-    { id: "Empyrean", label: "Empyrean", markersFile: null, layers: [], disabled: true },
+    { 
+        id: "Empyrean", 
+        label: "Empyrean", 
+        markersFile: null, 
+
+        layers: [
+             {
+                id: "Apotheosis",
+                icon: "icons/Apotheosis.png",
+                sublayers: [
+                     ],
+                defaultOn: false
+            }
+        ], 
+        //disabled: true 
+         tiles: [
+            { tileSource: "https://github.com/Kunavi22/NoitaMapFiles/blob/master/Empyrean/Empyrean-main-branch-middle-2025-01-25-786433191.dzi", x: mapSectionSpan },
+            { tileSource: "https://github.com/Kunavi22/NoitaMapFiles/blob/master/Empyrean/Empyrean-main-branch-left-2025-01-25-786433191.dzi", x: 0 },
+            { tileSource: "https://github.com/Kunavi22/NoitaMapFiles/blob/master/Empyrean/Empyrean-main-branch-right-2025-01-25-786433191.dzi", x: 2 * mapSectionSpan, width: mapSectionSpan }
+        ]
+    },
     { id: "HardMode", 
         label: "Noita Hard Mod", 
         markersFile: null, 
